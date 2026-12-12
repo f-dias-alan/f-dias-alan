@@ -43,9 +43,11 @@ Python · Java · JavaScript · TypeScript · C · C++ · Kotlin · Rust · Lua 
 
 ## Projetos
 
-- [**Trilha-Nadic-Backend**](https://github.com/f-dias-alan/Trilha-Nadic-Backend) — projeto na área de backend.
+- [**gut**](https://github.com/f-dias-alan/gut) — sistema de controle de versão inspirado no Git, escrito em Rust.
+- [**rsplayer**](https://github.com/f-dias-alan/rsplayer) — aplicativo Rust para reprodução e manipulação de mídia.
+- [**cli_music**](https://github.com/f-dias-alan/cli_music) — reprodutor de música para terminal, desenvolvido em Rust.
+- [**weather-companion**](https://github.com/f-dias-alan/weather-companion) — aplicativo Rust para adicionar cidades ao GNOME Weather.
 - [**DashboardVendas**](https://github.com/f-dias-alan/DashboardVendas) — painel de vendas.
-- [**weather-companion**](https://github.com/f-dias-alan/weather-companion) — projeto relacionado a clima e previsão do tempo.
 - [**TaskManager**](https://github.com/f-dias-alan/TaskManager) — gerenciamento de tarefas.
 
 ---
