@@ -2,7 +2,7 @@
 
 # Olá, eu sou Alan Dias
 
-### Desenvolvedor com foco em aplicações web e soluções backend
+### Desenvolvedor com foco em aplicações web, backend e Security Engineering
 
 Gosto de transformar ideias em aplicações úteis, aprender novas tecnologias e escrever código claro e bem estruturado.
 
@@ -15,6 +15,7 @@ Gosto de transformar ideias em aplicações úteis, aprender novas tecnologias e
 ## Sobre mim
 
 - Trabalho em projetos de desenvolvimento web e backend.
+- Tenho interesse em Security Engineering, aplicação segura e cibersegurança.
 - Tenho interesse em aprender, construir e aprimorar soluções de software.
 - Gosto de explorar desde interfaces até lógica de servidor e persistência de dados.
 
@@ -30,6 +31,19 @@ Python · Java · JavaScript · TypeScript · C · C++ · Kotlin · Rust · Lua 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Cibersegurança e Security Engineering
+
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+
+- Segurança de aplicações: OWASP Top 10, OWASP ASVS, Secure SDLC e threat modeling.
+- DevSecOps: SAST, DAST, análise de dependências, SBOM e segurança de pipelines CI/CD.
+- IAM e hardening: princípio do menor privilégio, autenticação, autorização, gestão de segredos e proteção de APIs.
+- Segurança de redes e sistemas: Linux, criptografia, firewalls, análise de vulnerabilidades e investigação de incidentes.
+- Ferramentas e práticas: Semgrep, Trivy, Gitleaks, Nmap, Wireshark, logging, monitoramento e resposta a incidentes.
 
 ## Estatísticas do GitHub
 
